@@ -1,0 +1,346 @@
+[
+    {
+        "category": "Drug Guideline",
+        "drug": "Enoxaparin",
+        "brand_examples": [
+            "OXYRIN",
+            "Clexane",
+            "Lovenox"
+        ],
+        "tier": "Tier 1",
+        "condition": "Acute Coronary Syndrome / PCI",
+        "guideline_source": "ACC/AHA 2022 ACS Guidelines",
+        "recommendation": "Low molecular weight heparin (LMWH) is a Tier 1 anticoagulant for all ACS presentations including STEMI and NSTEMI. Enoxaparin 1mg/kg SC is the preferred LMWH for PCI anticoagulation. Should be listed as the highest priority anticoagulant in any PCI case.",
+        "notes": "Preferred over unfractionated heparin in non-emergent PCI. Dose adjustment required if CrCl < 30 mL/min."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Aspirin (Acetylsalicylic Acid)",
+        "brand_examples": [
+            "ECOSPRIN",
+            "Disprin",
+            "Aspocid"
+        ],
+        "tier": "Tier 1",
+        "condition": "Post-PCI / ACS",
+        "guideline_source": "ACC/AHA 2021 Dual Antiplatelet Therapy Guidelines",
+        "recommendation": "Aspirin 75-100mg daily is mandatory lifelong after PCI with stent implantation. It is a cornerstone of DAPT (Dual Antiplatelet Therapy). Classify as Tier 1, highest priority medication post-PCI. Never omit from ranked output.",
+        "notes": "Should always be ranked alongside a P2Y12 inhibitor as dual antiplatelet therapy (DAPT)."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Ticagrelor",
+        "brand_examples": [
+            "AXCER",
+            "Brilinta",
+            "Brilique"
+        ],
+        "tier": "Tier 1",
+        "condition": "Post-PCI / NSTEMI / STEMI",
+        "guideline_source": "ESC 2023 ACS Guidelines",
+        "recommendation": "Ticagrelor 90mg BD is a Tier 1 P2Y12 inhibitor and preferred over clopidogrel in ACS patients undergoing PCI. Combined with aspirin as DAPT for minimum 12 months post drug-eluting stent (DES). AXCER is the brand name of ticagrelor.",
+        "notes": "PLATO trial showed superior outcomes vs clopidogrel in ACS. Avoid in patients with prior intracranial hemorrhage."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Atorvastatin / High-intensity Statin",
+        "brand_examples": [
+            "ATORVA",
+            "LIPVAS",
+            "Lipitor",
+            "Tonact"
+        ],
+        "tier": "Tier 2",
+        "condition": "Post-PCI / ACS / CAD",
+        "guideline_source": "ACC/AHA 2022 Cholesterol Guidelines",
+        "recommendation": "High-intensity statin therapy (Atorvastatin 40-80mg) is mandatory for all ACS and post-PCI patients regardless of baseline LDL. Target LDL < 55 mg/dL. Both ATORVA 80MG and LIPVAS 40 TAB are atorvastatin formulations and should be classified as Tier 2 essential cardiac medications.",
+        "notes": "LIPVAS 40 = Atorvastatin 40mg. ATORVA 80 = Atorvastatin 80mg. In PCI cases, 80mg preferred. Do not duplicate — if both appear, note as dose difference."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Ramipril + Metoprolol combination",
+        "brand_examples": [
+            "CARDACE METO",
+            "Cardace Meto 2.5/25"
+        ],
+        "tier": "Tier 2",
+        "condition": "Post-PCI / Heart Failure / CAD",
+        "guideline_source": "ACC/AHA 2022 Heart Failure Guidelines",
+        "recommendation": "CARDACE METO 2.5/25 is a fixed-dose combination of Ramipril (ACE inhibitor) 2.5mg + Metoprolol Succinate (beta-blocker) 25mg. Both drug classes are Tier 2 Class I recommendations post-MI and post-PCI to reduce mortality, prevent remodeling, and control heart rate. Rank as single high-priority Tier 2 combination item.",
+        "notes": "ACE inhibitor component prevents ventricular remodeling. Beta-blocker reduces mortality post-MI. Essential in EF < 40%."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Unfractionated Heparin",
+        "brand_examples": [
+            "CAPRIN",
+            "Heparin",
+            "UFH"
+        ],
+        "tier": "Tier 1",
+        "condition": "Intra-procedural PCI anticoagulation",
+        "guideline_source": "ACC/AHA 2021 PCI Guidelines",
+        "recommendation": "Unfractionated heparin (UFH) 5000 IU bolus is the standard intra-procedural anticoagulant during PCI to prevent catheter thrombosis. CAPRIN 5000 IU INJ is UFH and should be ranked Tier 1 as a procedural anticoagulant.",
+        "notes": "Given IV bolus during procedure. ACT monitoring required. Can be used alongside LMWH in select protocols."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Fentanyl",
+        "brand_examples": [
+            "THEMIFENT",
+            "Fentanil"
+        ],
+        "tier": "Tier 1",
+        "condition": "Procedural sedation / analgesia during PCI",
+        "guideline_source": "ACC/AHA 2021 PCI Procedural Standards",
+        "recommendation": "Fentanyl is the preferred opioid analgesic for procedural pain management during cardiac catheterization and PCI. THEMIFENT is a brand of Fentanyl injection. Classify as Tier 1 for procedural cases.",
+        "notes": "Short-acting opioid. Used for conscious sedation alongside midazolam in cath lab. Essential for patient comfort and cooperation during PCI."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Nicorandil",
+        "brand_examples": [
+            "NIKORAN",
+            "Nikorel"
+        ],
+        "tier": "Tier 2",
+        "condition": "Refractory angina / coronary vasospasm prevention post-PCI",
+        "guideline_source": "ESC 2019 Chronic Coronary Syndrome Guidelines",
+        "recommendation": "Nicorandil is a potassium channel opener and nitrate with anti-anginal properties. NIKORAN-2 INJ is IV nicorandil used intra-procedurally to prevent coronary vasospasm and no-reflow phenomenon during PCI. Rank as Tier 2.",
+        "notes": "Used in cath lab to prevent slow-flow/no-reflow. Oral form used for refractory stable angina."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Ceftriaxone",
+        "brand_examples": [
+            "MONOCEF",
+            "Oframax",
+            "Rocephin"
+        ],
+        "tier": "Tier 3",
+        "condition": "Peri-procedural antibiotic prophylaxis / infection",
+        "guideline_source": "Institutional PCI Infection Control Protocol",
+        "recommendation": "Ceftriaxone 1g IV is a third-generation cephalosporin used as peri-procedural antibiotic prophylaxis in some institutions or for treating concurrent infections. Classify as Tier 3 supportive therapy in PCI cases unless active sepsis is present.",
+        "notes": "Not a standard ACC/AHA recommendation for routine PCI prophylaxis but used institutionally. Escalate to Tier 2 if active infection markers present."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Pantoprazole",
+        "brand_examples": [
+            "PANTOCID",
+            "Pan",
+            "Pantodac"
+        ],
+        "tier": "Tier 3",
+        "condition": "GI prophylaxis during dual antiplatelet therapy",
+        "guideline_source": "ACC/AHA 2021 DAPT Guidelines",
+        "recommendation": "Proton pump inhibitor (PPI) co-therapy is recommended in patients on dual antiplatelet therapy (DAPT) to reduce GI bleeding risk. Pantoprazole 40mg is the preferred PPI. Classify as Tier 3 adjunct/supportive therapy.",
+        "notes": "Especially important in elderly patients (>65y), history of GI bleed, or concurrent NSAID use."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Ondansetron",
+        "brand_examples": [
+            "ONDET",
+            "Emeset",
+            "Zofran"
+        ],
+        "tier": "Tier 3",
+        "condition": "Nausea/vomiting post-opioid / post-procedure",
+        "guideline_source": "Supportive Care Guidelines",
+        "recommendation": "Ondansetron 4mg IV is a 5-HT3 antagonist antiemetic used to manage opioid-induced nausea (e.g., after fentanyl) or post-procedural nausea. Classify as Tier 3 symptomatic/supportive medication.",
+        "notes": "Non-cardiac drug. Supportive role only."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Paracetamol / Acetaminophen",
+        "brand_examples": [
+            "AEQUIMOL",
+            "Calpol",
+            "Dolo"
+        ],
+        "tier": "Tier 3",
+        "condition": "Post-procedural pain / fever management",
+        "guideline_source": "WHO Analgesic Ladder / Supportive Care",
+        "recommendation": "Paracetamol 1g IV is a first-line non-opioid analgesic and antipyretic for post-procedural pain and fever. Safe in cardiac patients. Classify as Tier 3 supportive therapy.",
+        "notes": "Preferred over NSAIDs post-PCI as NSAIDs increase cardiovascular risk."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Lactulose",
+        "brand_examples": [
+            "DUPHALAC",
+            "Looz",
+            "Cremaffin"
+        ],
+        "tier": "Tier 3",
+        "condition": "Constipation prophylaxis",
+        "guideline_source": "Supportive Care Guidelines",
+        "recommendation": "Lactulose syrup (Duphalac) is an osmotic laxative used to prevent constipation in post-PCI patients on opioids or restricted mobility. Classify as Tier 3 supportive/symptomatic therapy. Low clinical priority.",
+        "notes": "Important to prevent Valsalva maneuver which can strain the puncture site post-femoral access PCI."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Alprazolam",
+        "brand_examples": [
+            "RESTYL",
+            "Alprax",
+            "Xanax"
+        ],
+        "tier": "Tier 3",
+        "condition": "Pre-procedural anxiolysis",
+        "guideline_source": "Supportive Care / Cath Lab Protocols",
+        "recommendation": "Alprazolam (Restyl 0.25mg) is a benzodiazepine used for pre-procedural anxiety management in patients undergoing catheterization or PCI. Classify as Tier 3 adjunct therapy.",
+        "notes": "Short-term use only. Not a cardiac medication per se. Sedation and anxiolysis role."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Vitamin D3",
+        "brand_examples": [
+            "UPRISE D3",
+            "Calcirol",
+            "D-Rise"
+        ],
+        "tier": "Tier 3",
+        "condition": "Vitamin D deficiency supplementation",
+        "guideline_source": "General Medicine / Supportive Care",
+        "recommendation": "Vitamin D3 60,000 IU (Uprise D3 60K) is a weekly supplementation for Vitamin D deficiency. In cardiac patients, low Vitamin D has been associated with poor outcomes but supplementation is not a primary cardiac treatment. Classify as Tier 3 adjunct therapy.",
+        "notes": "Low clinical priority in acute cardiac setting. Continue as outpatient supplementation."
+    },
+    {
+        "category": "Drug Guideline",
+        "drug": "Methylcobalamin + B-complex",
+        "brand_examples": [
+            "OPTINEURON",
+            "Cobadex",
+            "Nervijen"
+        ],
+        "tier": "Tier 3",
+        "condition": "Neuroprotection / B-vitamin supplementation",
+        "guideline_source": "Supportive / Nutritional Guidelines",
+        "recommendation": "Optineuron injection contains methylcobalamin (Vitamin B12), B1, B6 — a neurotropic vitamin combination. Not a cardiac medication. Classify as Tier 3 supportive/adjunct therapy with low cardiac priority.",
+        "notes": "Often co-prescribed for general nutritional support or peripheral neuropathy. Not directly relevant to ACS or PCI management."
+    },
+    {
+        "category": "Investigation Guideline",
+        "test": "HIV 1/2 By Spot",
+        "tier": "Top Tier",
+        "condition": "Pre-procedural viral screening",
+        "guideline_source": "National Blood Safety and Infection Control Guidelines",
+        "recommendation": "HIV 1/2 rapid test is a mandatory pre-procedural viral marker test before any invasive cardiac procedure including PCI, cardiac surgery, or catheterization. It is a Top Tier investigation as it determines infection control protocols, procedural precautions, and eligibility for certain treatments. Always rank in top 3.",
+        "notes": "Required for cath lab team safety and post-procedure blood product decisions."
+    },
+    {
+        "category": "Investigation Guideline",
+        "test": "HBsAntigen",
+        "tier": "Top Tier",
+        "condition": "Pre-procedural hepatitis B screening",
+        "guideline_source": "National Blood Safety Guidelines",
+        "recommendation": "HBsAg (Hepatitis B Surface Antigen) is a mandatory pre-procedural viral marker. Top Tier investigation alongside HIV and HCV. Positive result affects treatment decisions, drug selection (e.g., antiviral co-therapy), and transmission precautions.",
+        "notes": "Bundle with HIV and HCV as standard pre-procedure viral panel."
+    },
+    {
+        "category": "Investigation Guideline",
+        "test": "HCV By Spot",
+        "tier": "Top Tier",
+        "condition": "Pre-procedural hepatitis C screening",
+        "guideline_source": "National Blood Safety Guidelines",
+        "recommendation": "HCV (Hepatitis C Virus) antibody rapid test is mandatory pre-procedural viral marker. Top Tier investigation. Affects drug metabolism decisions, surgical risk, and infection control measures.",
+        "notes": "Part of standard pre-PCI viral screening panel."
+    },
+    {
+        "category": "Investigation Guideline",
+        "test": "X-ray Chest (Portable)",
+        "tier": "Top Tier",
+        "condition": "Cardiac / pulmonary assessment",
+        "guideline_source": "ACC/AHA 2021 Cardiac Imaging Guidelines",
+        "recommendation": "Portable chest X-ray is a Top Tier investigation in all cardiac admissions. Assesses cardiac size, pulmonary edema, pleural effusion, pneumothorax, and catheter/line positioning post-procedure. Must always be ranked as highest priority imaging test.",
+        "notes": "Portable variant used in ICU or bedside. Equivalent clinical priority to standard CXR."
+    },
+    {
+        "category": "Investigation Guideline",
+        "test": "CBC (Complete Blood Count)",
+        "tier": "Middle Tier",
+        "condition": "Baseline hematology / anemia assessment",
+        "guideline_source": "Standard Pre-PCI Workup",
+        "recommendation": "CBC is a Middle Tier investigation essential in pre-PCI workup to assess for anemia (which worsens myocardial oxygen demand), thrombocytopenia (affects antiplatelet dosing), and leukocytosis (suggests infection). Rank after imaging and viral markers.",
+        "notes": "Hemoglobin < 10g/dL requires transfusion consideration before elective PCI."
+    },
+    {
+        "category": "Investigation Guideline",
+        "test": "Creatinine",
+        "tier": "Middle Tier",
+        "condition": "Renal function assessment pre-contrast",
+        "guideline_source": "ACC/AHA 2021 PCI Guidelines — Contrast Nephropathy Prevention",
+        "recommendation": "Serum creatinine is a Middle Tier critical investigation before PCI as contrast nephropathy is a major post-PCI complication. eGFR calculation from creatinine determines contrast dose adjustment and need for pre-hydration. Essential for safe procedural planning.",
+        "notes": "eGFR < 60 mL/min requires contrast minimization and pre/post-hydration protocol."
+    },
+    {
+        "category": "Investigation Guideline",
+        "test": "Electrolytes",
+        "tier": "Middle Tier",
+        "condition": "Electrolyte status — arrhythmia risk",
+        "guideline_source": "ACC/AHA 2022 Arrhythmia Management",
+        "recommendation": "Serum electrolytes (Na, K, Cl, HCO3) are Middle Tier investigations in ACS. Hypokalemia and hypomagnesemia significantly increase risk of ventricular arrhythmias post-MI and during PCI. Electrolyte correction is essential before and after procedure.",
+        "notes": "Target K+ > 4.0 mEq/L post-MI to minimize arrhythmia risk. Hyponatremia may indicate heart failure."
+    },
+    {
+        "category": "Device / Consumable Classification",
+        "item": "STENT XIENCE ALPINE",
+        "type": "Drug-Eluting Stent (DES)",
+        "classification": "Surgical Implant — NOT a medication",
+        "guideline_source": "ACC/AHA 2021 PCI Device Guidelines",
+        "recommendation": "Xience Alpine is an everolimus-eluting cobalt-chromium coronary stent (Drug-Eluting Stent). It is a cardiac implant device, NOT a pharmaceutical drug. Classify as 'Implant' subcategory if classified at all. Do NOT include in medication ranking. It is the primary intervention item.",
+        "notes": "DES requires DAPT (aspirin + ticagrelor/clopidogrel) for minimum 6-12 months post-implantation."
+    },
+    {
+        "category": "Device / Consumable Classification",
+        "item": "BALLOON NC TREK NEO",
+        "type": "Non-compliant PCI balloon catheter",
+        "classification": "Surgical Consumable — NOT a medication",
+        "guideline_source": "PCI Procedural Guidelines",
+        "recommendation": "NC Trek Neo is a non-compliant (NC) balloon catheter used during PCI for lesion preparation and post-dilation of stents. It is a procedural consumable device, NOT a medication. Should be classified as irrelevant in drug classification pipelines.",
+        "notes": "Non-compliant balloons are used for high-pressure post-dilation of stents to ensure full expansion."
+    },
+    {
+        "category": "Device / Consumable Classification",
+        "item": "INFLATION DEVICE BARD",
+        "type": "Balloon inflation syringe",
+        "classification": "Surgical Consumable — NOT a medication",
+        "guideline_source": "PCI Procedural Equipment Standards",
+        "recommendation": "Bard inflation device is a pressure-monitored syringe used to inflate and deflate PCI balloons to specified atmospheres. It is a procedural consumable, NOT a pharmaceutical. Classify as irrelevant in medication pipelines.",
+        "notes": "Standard cath lab equipment."
+    },
+    {
+        "category": "Clinical Protocol",
+        "protocol": "DAPT Post Drug-Eluting Stent (DES)",
+        "condition": "Post-PCI with Xience Alpine DES",
+        "guideline_source": "ACC/AHA 2021 Dual Antiplatelet Therapy Guidelines",
+        "recommendation": "After implantation of a drug-eluting stent (DES) like Xience Alpine, DAPT is mandatory for minimum 12 months: Aspirin 75-100mg daily (lifelong) + Ticagrelor 90mg BD or Clopidogrel 75mg daily. Both antiplatelet agents should be ranked as Tier 1 together. Early discontinuation of DAPT significantly increases stent thrombosis risk.",
+        "notes": "In patients with high bleeding risk, shorter DAPT duration (6 months) may be considered after cardiologist review."
+    },
+    {
+        "category": "Clinical Protocol",
+        "protocol": "Contrast Nephropathy Prevention Post-PCI",
+        "condition": "Post-PCI renal protection",
+        "guideline_source": "ACC/AHA 2021 PCI Guidelines",
+        "recommendation": "Normal Saline (NS) IV hydration before and after PCI is the standard protocol for contrast-induced nephropathy (CIN) prevention. NS INJ 500ML and NS 100ML are IV fluids used for hydration and drug dilution. Classify NS as IV fluid (non-medicinal or supportive), NOT as a ranked therapeutic medication.",
+        "notes": "Isotonic saline is the preferred hydration fluid. Rate adjusted based on clinical status and EF."
+    },
+    {
+        "category": "Clinical Protocol",
+        "protocol": "Peri-PCI Analgesia and Sedation",
+        "condition": "Procedural comfort during cardiac catheterization",
+        "guideline_source": "Cath Lab Sedation Protocol",
+        "recommendation": "Standard peri-PCI sedation includes: Fentanyl (opioid analgesia) + Alprazolam or midazolam (anxiolysis). Post-procedure, Paracetamol and Ondansetron are used for pain and nausea management respectively. These are supportive Tier 3 medications in the context of PCI.",
+        "notes": "Sedation protocol varies by institution. Conscious sedation preferred over general anesthesia for PCI."
+    },
+    {
+        "category": "Patient Profile",
+        "profile": "Elderly Male Post-PCI",
+        "age_group": "65-75 years",
+        "condition": "ACS / Elective PCI with DES",
+        "recommendation": "For elderly males (>65y) post-PCI: (1) High-intensity statin mandatory, (2) DAPT with careful bleeding risk assessment, (3) ACE inhibitor + beta-blocker if EF reduced, (4) PPI co-prescription with DAPT, (5) Vitamin D and B12 supplementation common comorbidities. GI protection with Pantoprazole is particularly important in elderly patients on DAPT.",
+        "notes": "Elderly patients have higher bleeding risk and polypharmacy concerns. Renal function monitoring critical with contrast exposure."
+    }
+]
